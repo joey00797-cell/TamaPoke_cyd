@@ -1,4 +1,4 @@
-# NiceMCU-32S-DEV 2.8" port (ESP32 + ST7789 + CST816D)
+﻿# NiceMCU-32S-DEV 2.8" port (ESP32 + ST7789 + CST816D)
 
 A second rectangular board on top of the existing `BOARD_CYD_RECT` port. Build with
 `pio run -e nicemcu -t upload` (`-e nicemcu-touchdebug` prints raw touch values on serial).
@@ -39,5 +39,4 @@ the banded framebuffer is allocated; flash use 28 % of the 3 MB `huge_app` parti
   two-line wrapping, info card rows laid out on one line (label left, value right).
 
 ## Not done / ideas
-- Battery readout (the board has a battery connector; the sense pin is not identified yet).
 - The touch calibration screen could also serve the resistive CYD.
